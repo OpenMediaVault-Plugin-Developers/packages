@@ -853,19 +853,19 @@ Description: OpenMediaVault WebDAV plugin.
 Plugin-Section: filesystems
 
 Package: openmediavault-wireguard
-Version: 8.0.4
+Version: 8.0.5
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 363
-Depends: qrencode, wireguard, php-zip, openmediavault (>= 8)
+Installed-Size: 364
+Depends: qrencode, wireguard, php-zip, openmediavault (>= 8.7.2)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-wireguard/openmediavault-wireguard_8.0.4_all.deb
-Size: 28328
-SHA256: 63ca00b01fa1588627d198205974bd85a6d8e5b9b7ad073585ae06449fd26c70
-SHA1: 809e41b2cfc7eec1e1d53de30316ce1ba44cfcea
-MD5sum: a985440ddd903b60e5e9a2a0b6c430b4
+Filename: pool/main/o/openmediavault-wireguard/openmediavault-wireguard_8.0.5_all.deb
+Size: 28708
+SHA256: f333b69dc19ddd5d6068f00b17898305b041bab15b0926ccc7189681755fbfe3
+SHA1: d1b9a2a039e254ddfd580da673c38c644ef763fa
+MD5sum: 03df78b777521718c03f7fd140148a5a
 Description: openmediavault WireGuard plugin
  WireGuard is an extremely simple yet fast and modern VPN
  that utilizes state-of-the-art cryptography. It aims to be
