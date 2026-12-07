@@ -364,18 +364,18 @@ Description: locate plugin for OpenMediaVault.
 Plugin-Section: utilities
 
 Package: openmediavault-luksencryption
-Version: 8.1.6
+Version: 8.1.7
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 543
-Depends: busybox, coreutils, cryptsetup, cryptsetup-bin, openmediavault (>= 8), systemd-cryptsetup
+Installed-Size: 553
+Depends: busybox, coreutils, cryptsetup, cryptsetup-bin, openmediavault (>= 8.7.2), systemd-cryptsetup
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-luksencryption/openmediavault-luksencryption_8.1.6_all.deb
-Size: 43000
-SHA256: fbfcc686174805b3475318f8606259eee1df8f57bec20ba275d3c28fa10d28a3
-SHA1: d5ff82c0cb9ba7c3b6914d785d498404cf920d1b
-MD5sum: 0f32efea2ea439df96d532a0ca171ccb
+Filename: pool/main/o/openmediavault-luksencryption/openmediavault-luksencryption_8.1.7_all.deb
+Size: 45284
+SHA256: 8a1d24cf31c443d2a9c338c154929da0d6d2767cd2c5d51ee7e2d1cc1c9e60dc
+SHA1: 5a9cc4de3255a5020093dc763ad01adf172ad03f
+MD5sum: f52ed3d3b94408abdf069af65d84b184
 Description: OpenMediaVault LUKS encryption plugin
  LUKS is the standard for Linux hard disk encryption. By providing a
  standard on-disk-format, it not only facilitates compatibility
