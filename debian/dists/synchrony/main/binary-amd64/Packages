@@ -330,19 +330,19 @@ Description: Docker image update checker
 Plugin-Section: utilities
 
 Package: openmediavault-iperf3
-Version: 8.0
+Version: 8.0.1
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 82
-Depends: iperf3, openmediavault (>= 8)
+Depends: iperf3, openmediavault (>= 8.7.2)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-iperf3/openmediavault-iperf3_8.0_all.deb
-Size: 9460
-SHA256: 8f873154acdaae9475405f673520c43e555525f0a44cff46a2697721e9ee89e6
-SHA1: 7c20aa6dc9d1a0a2e10bc2b2f386a1806bf5670b
-MD5sum: 1404a5792d8f86320df49aa8fab70076
+Filename: pool/main/o/openmediavault-iperf3/openmediavault-iperf3_8.0.1_all.deb
+Size: 9604
+SHA256: ad1aad7cf3c271bf62198ff845b5b469e42dffc5aafeeb6d9d54c4dad726bb44
+SHA1: 96723b4ec5adae3c49c860deb2ffb8f471434ad7
+MD5sum: a760ab5df94b6f899805889e33061449
 Description: OpenMediaVault iPerf3 plugin
  iperf3 is a tool for performing network throughput measurements.
  It can test TCP, UDP, or SCTP throughput.  To perform an iperf3
