@@ -236,6 +236,28 @@ Description: OpenMediaVault Fail2ban plugin
  exploits, etc
 Plugin-Section: network
 
+Package: openmediavault-filemanager
+Version: 8.0
+Architecture: all
+Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
+Installed-Size: 780
+Depends: openmediavault (>= 8.7.2), acl, bzip2, file, libarchive-tools, php-curl, php-zip, python3, xz-utils, zstd, systemd | systemd-standalone-sysusers | systemd-sysusers
+Homepage: http://omv-extras.org/
+Priority: optional
+Section: net
+Filename: pool/main/o/openmediavault-filemanager/openmediavault-filemanager_8.0_all.deb
+Size: 67936
+SHA256: 6aa3fe24eba4fe1eafc7173dd60a4c043f326998a5cf57ad32c949c947e24a39
+SHA1: a1d35eb3fab74822269426ebcc7f950c981d094f
+MD5sum: 27992d4ee1210e95f1988a0dc34b1510
+Description: OpenMediaVault native file manager plugin
+ A native file manager built entirely on the OpenMediaVault declarative
+ workbench framework. Browse, search, preview, edit, upload, download,
+ download from URLs, copy, move, compress and extract files within shared
+ folders, with a trash, permission management and an audit log, without
+ any external application.
+Plugin-Section: utilities
+
 Package: openmediavault-hddfanctrl
 Version: 8.0.3
 Architecture: all
