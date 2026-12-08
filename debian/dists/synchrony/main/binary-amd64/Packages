@@ -742,6 +742,37 @@ Description: OpenMediaVault plugin to spin down disks that ignore their timer
  spindown time without reads or writes, puts the disk to sleep.
 Plugin-Section: storage
 
+Package: openmediavault-standbysystemdisk
+Version: 8.0.0
+Architecture: all
+Maintainer: Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>
+Installed-Size: 1196
+Depends: openmediavault (>= 8), python3 (>= 3.9), dosfstools, e2fsprogs, efibootmgr, fdisk, rsync (>= 3.5.0)
+Homepage: https://nader-eloshaiker.github.io/openmediavault-standbysystemdisk/
+Priority: optional
+Section: admin
+Filename: pool/main/o/openmediavault-standbysystemdisk/openmediavault-standbysystemdisk_8.0.0_all.deb
+Size: 74148
+SHA256: 556180755b777e7e8c80eedaf418bcfe07b1116750e8d7537d7b931639a7b927
+SHA1: 2fb627f263beddd9ae4488680f5d5575d91a786f
+MD5sum: 42046ed66021998adb8746a2d266c879
+Description: OpenMediaVault plugin to keep a bootable standby system disk
+ Keeps a second disk as a startable copy of the openmediavault system
+ disk. Changes are copied once the system has stayed the same for a
+ while (2 days by default), so a change or an update that breaks the
+ system does not reach the copy at once. If the system disk dies, the
+ firmware starts the NAS from the copy; if a change breaks the system,
+ the last good copy can be chosen in the boot menu. From the copy, a
+ new main disk can be rebuilt in the web UI.
+ .
+ The copying is done by the included os-clone tool, which this plugin
+ configures, schedules and monitors. Supports 64-bit Intel or AMD PCs
+ that start in UEFI mode, with an ext4 root file system on a plain
+ partition, including systems that start from a separate USB stick
+ holding the EFI system partition and /boot. On other systems the
+ plugin installs but cannot be enabled.
+Plugin-Section: system
+
 Package: openmediavault-symlinks
 Version: 8.0.1
 Architecture: all

@@ -1,25 +1,25 @@
 Codename: synchrony
-Date: Mon, 07 Dec 2026 12:12:12 UTC
+Date: Tue, 08 Dec 2026 14:02:13 UTC
 Architectures: amd64 arm64
 Components: main
 Description: omv-extras plugin repository for OMV 8.x Synchrony
 MD5Sum:
- a929cf0c1fdefa1c97c7f1491981d946 37722 main/binary-amd64/Packages
- 932c9958dcacd7bab0ed694c15d021fd 12050 main/binary-amd64/Packages.gz
+ 2b4f25e717ea2596ff040c229f33f65a 39339 main/binary-amd64/Packages
+ 4b9a61e5c1ef7dfd7ab3724612c2b938 12645 main/binary-amd64/Packages.gz
  13eea9161c1f79b0d81296677afee676 100 main/binary-amd64/Release
  1f50515b02e9938b626a9f096c6e23b0 35933 main/binary-arm64/Packages
  4c1778986c98f6c9c49cc36716b954c8 11543 main/binary-arm64/Packages.gz
  a41bf22cb5943320099d60ba7efbd2cc 100 main/binary-arm64/Release
 SHA1:
- 1a4af6cf9dc88947d733d8902ede83aa17259c6d 37722 main/binary-amd64/Packages
- 7d30710959ded32eae0f84dbe118cf8c1d4be0a4 12050 main/binary-amd64/Packages.gz
+ 56ccd8f859a993107a6112baf54776b8557b33e5 39339 main/binary-amd64/Packages
+ 27d5d1667257fedef9520eec4c8003e54c7cdaff 12645 main/binary-amd64/Packages.gz
  c249fa72c2baefedbef59622a2eb5fb9c0f6078f 100 main/binary-amd64/Release
  18b73c33d1ac198b56aec78855d1347256180324 35933 main/binary-arm64/Packages
  f98714e8e31aa0e1ecaa666b7398427234294bee 11543 main/binary-arm64/Packages.gz
  b4f3dd4e82d3e146c94233e4697de22148a6bd54 100 main/binary-arm64/Release
 SHA256:
- cc77f1c93cee780a36e2b5c4ef4977741cb121a993cf8c08aa082ac50acd900f 37722 main/binary-amd64/Packages
- 462d0330060bc2f75125083015285df37ea65918a0fc6eb7850d4ba6422f7a8b 12050 main/binary-amd64/Packages.gz
+ 17e8c47fb6c949eb3f2d30c5fe0c9ef9686fc6082fbb9d2c671cdad22636bfc5 39339 main/binary-amd64/Packages
+ afa602b5413f025de08e6e247d173a5dcb6699cfe0a02947c035f9e88b66240e 12645 main/binary-amd64/Packages.gz
  c5d4d1d1f7275ff07a01fe8446ef174bbbd57768dd13d775c3b4ab7f64bae8d1 100 main/binary-amd64/Release
  61c6a35c5b85e996064230a754735e0bf4ec2406a8c2dbe8e8fd69a683c738f8 35933 main/binary-arm64/Packages
  e981d737e1e159205af749b66022fcfceded9a5edfb85e8af99bf3e4e5000626 11543 main/binary-arm64/Packages.gz
