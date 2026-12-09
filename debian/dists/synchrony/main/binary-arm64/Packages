@@ -328,20 +328,20 @@ Description: OpenMediaVault iPerf3 plugin
 Plugin-Section: network
 
 Package: openmediavault-kvm
-Version: 8.3.6
+Version: 8.4.0
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 2055
-Depends: distro-info, dnsmasq-base, gawk, ksmtuned, libosinfo-bin, libvirt-clients, libvirt-daemon, libvirt-daemon-driver-lxc, libvirt-daemon-system, lsscsi, lxc, lxc-templates, netcat-openbsd, novnc, openmediavault (>= 8), openmediavault-sharerootfs, osinfo-db, osinfo-db-tools, ovmf, php-curl, php-xml, python3-flask, python3-libvirt, python3-psutil, python3-websockify, qemu-efi-aarch64, qemu-efi-arm, qemu-system-arm, qemu-system-data, qemu-system-ppc, qemu-system-x86, qemu-system-modules-spice, qemu-utils, spice-html5, swtpm, swtpm-tools, uuid, virtinst, whois, xz-utils, zstd
-Recommends: openmediavault-cterm (>= 8)
+Installed-Size: 2135
+Depends: distro-info, dnsmasq-base, gawk, ksmtuned, libosinfo-bin, libvirt-clients, libvirt-daemon, libvirt-daemon-driver-lxc, libvirt-daemon-system, lsscsi, lxc, lxc-templates, netcat-openbsd, novnc, openmediavault (>= 8.8.4), openmediavault-sharerootfs, osinfo-db, osinfo-db-tools, ovmf, php-curl, php-xml, python3-flask, python3-libvirt, python3-psutil, python3-websockify, qemu-efi-aarch64, qemu-efi-arm, qemu-system-arm, qemu-system-data, qemu-system-ppc, qemu-system-x86, qemu-system-modules-spice, qemu-utils, spice-html5, swtpm, swtpm-tools, uuid, virtinst, whois, xz-utils, zstd
+Recommends: openmediavault-cterm (>= 8.0.6)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-kvm/openmediavault-kvm_8.3.6_all.deb
-Size: 207968
-SHA256: d56df278ccc9c9ed8a22f66bbd2233fb7341cb61c07490841dac57a116c35523
-SHA1: 6a852e79bf68a9a8fca43399b7a5ab3582466a30
-MD5sum: 0d43f7fe50e4f7eaac2b40fa4dbc27f2
+Filename: pool/main/o/openmediavault-kvm/openmediavault-kvm_8.4.0_all.deb
+Size: 229104
+SHA256: c8279964ac38ea82f9499a7e0b3b9741cddf4de2d9a52645ce4d46c7d5bd9039
+SHA1: 36cf8ed2bfc07e23957cd21fb48a8d4a3f55497c
+MD5sum: 4c0028d52d9082c23d5c0c6651e95b9b
 Description: kvm plugin for OpenMediaVault.
 Plugin-Section: utilities
 
