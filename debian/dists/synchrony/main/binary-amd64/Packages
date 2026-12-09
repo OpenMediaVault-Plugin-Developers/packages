@@ -55,20 +55,20 @@ Description: OMV ZFS provider (DKMS)
  when running a non-Proxmox kernel.
 
 Package: omv-zfs-provider-pve
-Version: 8.0.1
+Version: 8.0.2
 Architecture: amd64
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 8
-Depends: proxmox-headers-6.14 | proxmox-headers-6.17 | proxmox-headers-7.0, proxmox-kernel-6.14 | proxmox-kernel-6.17 | proxmox-kernel-7.0
+Depends: proxmox-headers-6.14 | proxmox-headers-6.17 | proxmox-headers-7.0 | proxmox-headers-7.3, proxmox-kernel-6.14 | proxmox-kernel-6.17 | proxmox-kernel-7.0 | proxmox-kernel-7.3
 Conflicts: omv-zfs-provider-dkms
 Provides: omv-zfs-provider
 Priority: optional
 Section: admin
-Filename: pool/main/o/omv-zfs-provider-pve/omv-zfs-provider-pve_8.0.1_amd64.deb
-Size: 1752
-SHA256: 16235feb401d8a0d0db784a5c856a621262f73f965bd33ff90fd4066927129fd
-SHA1: 096197d2bde7cccc17b80a63623999cb23d02555
-MD5sum: e43d94c4562409e04332b8f71eef5de4
+Filename: pool/main/o/omv-zfs-provider-pve/omv-zfs-provider-pve_8.0.2_amd64.deb
+Size: 1792
+SHA256: 2773c84d5dd7d72c0613db9deb2949e80794bb557e69cdf63ae10a4fef0b7f76
+SHA1: 80cdecf2318300184d3802d9e6ac690e4d4c5c8e
+MD5sum: 2bb1d732c9be13eaa8635380f0e26965
 Description: OMV ZFS provider (Proxmox)
  Metapackage used by the OMV ZFS plugin to select Proxmox ZFS modules when
  running a Proxmox (pve) kernel.
