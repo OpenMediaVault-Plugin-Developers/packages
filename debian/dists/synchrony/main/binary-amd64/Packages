@@ -515,6 +515,33 @@ Description: openmediavault mount editor plugin
  Allow editing of filesystem mount options.
 Plugin-Section: filesystems
 
+Package: openmediavault-nvidiamanagement
+Version: 8.0.0
+Architecture: all
+Maintainer: Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>
+Installed-Size: 829
+Depends: openmediavault (>= 8), python3 (>= 3.9)
+Suggests: nvidia-smi | nvidia-driver-cuda
+Homepage: https://github.com/nader-eloshaiker/openmediavault-nvidiamanagement
+Priority: optional
+Section: admin
+Filename: pool/main/o/openmediavault-nvidiamanagement/openmediavault-nvidiamanagement_8.0.0_all.deb
+Size: 53924
+SHA256: e55d7d0e976aa95c302ca8dfe4243e8a2fb0b5339f1a71a8ab6f1ece9a913471
+SHA1: 6805ca07987f28cb813dc0af8cb5f4d6af29ed4d
+MD5sum: 44929f898256a931482bb8b06b28b56f
+Description: OpenMediaVault NVIDIA GPU management plugin
+ Shows NVIDIA graphics cards in openmediavault: load, memory, temperature,
+ power, clocks, PCIe link, video engine use and throttling; the programs
+ using each GPU and the container each one runs in; and health checks for
+ the driver and kernel. Sends notifications for high temperature, GPU
+ errors (Xid) and a driver missing for a kernel.
+ .
+ For GTX 16, RTX 20 and newer cards it can install NVIDIA's driver from
+ NVIDIA's own package source when the administrator asks for it; a
+ driver installed another way is left alone.
+Plugin-Section: utilities
+
 Package: openmediavault-nvmetcp
 Version: 8.0.1
 Architecture: all
