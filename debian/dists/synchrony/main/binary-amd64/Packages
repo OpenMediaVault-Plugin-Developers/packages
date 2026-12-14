@@ -374,7 +374,7 @@ Description: kernel package
 Plugin-Section: utilities
 
 Package: openmediavault-kvm
-Version: 8.4.1
+Version: 8.4.2
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 2136
@@ -383,11 +383,11 @@ Recommends: openmediavault-cterm (>= 8.0.6)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-kvm/openmediavault-kvm_8.4.1_all.deb
-Size: 229500
-SHA256: 3b3bcce2d2a63c1bb4413e2d50af7a36547dd377d665a25df12bfa0dc1c34a08
-SHA1: 45b15937f66cb97d797c256e3d2f57399f07d09c
-MD5sum: dd82decb360841e930c4ac1ffa20661c
+Filename: pool/main/o/openmediavault-kvm/openmediavault-kvm_8.4.2_all.deb
+Size: 229612
+SHA256: 2fc28c42cb36c5ee6a48751a69c13cda00ca4f5a62c848dcd7ec685e2c6b6953
+SHA1: b8262152f931e7b3b299bcb99a0234123f144457
+MD5sum: 01f477a6f1bbd872a5b839a5ec437443
 Description: kvm plugin for OpenMediaVault.
 Plugin-Section: utilities
 
