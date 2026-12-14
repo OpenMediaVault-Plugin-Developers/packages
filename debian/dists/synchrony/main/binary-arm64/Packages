@@ -132,18 +132,18 @@ Description: backup plugin for OpenMediaVault.
 Plugin-Section: backup
 
 Package: openmediavault-borgbackup
-Version: 8.2.5
+Version: 8.2.6
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 851
 Depends: openmediavault (>= 8.7.2), python3-llfuse, borgbackup
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-borgbackup/openmediavault-borgbackup_8.2.5_all.deb
-Size: 67604
-SHA256: a994b0f08c4557ef57ab63af74f25c8715bf7cee16703861303c327aafb67688
-SHA1: b1a25f6e194b2fc8383c5227d0de2f0a08471aac
-MD5sum: 0571d90041919a214da8420b7b9c8024
+Filename: pool/main/o/openmediavault-borgbackup/openmediavault-borgbackup_8.2.6_all.deb
+Size: 67676
+SHA256: 54a8a21d751b556a0efc3c427097b5e6c782e3c255ca89903e5903ca51ffb070
+SHA1: c0cfd2c4e0039bce69c8bbf66acd488a15f344c9
+MD5sum: b82369817180eba68c3b4e602187049a
 Description: borgbackup plugin for OpenMediaVault.
  BorgBackup is a deduplicating backup program.
  Optionally, it supports compression and authenticated
