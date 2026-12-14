@@ -836,18 +836,18 @@ Description: temperature monitoring plugin for openmediavault
 Plugin-Section: filesystems
 
 Package: openmediavault-tgt
-Version: 8.0.1
+Version: 8.0.2
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 204
+Installed-Size: 206
 Depends: tgt, openmediavault (>= 8), openmediavault-sharerootfs
 Priority: optional
 Section: devel
-Filename: pool/main/o/openmediavault-tgt/openmediavault-tgt_8.0.1_all.deb
-Size: 15688
-SHA256: 10e7a628643e88dc5a7a7c53fd83408bdba80c1f859adbd7aaf56a0a42146654
-SHA1: cd3e57937b391434abf70bcdb59306d890dbf12f
-MD5sum: 2f9d2be078f626faaae871dd0266592c
+Filename: pool/main/o/openmediavault-tgt/openmediavault-tgt_8.0.2_all.deb
+Size: 16448
+SHA256: 040c1a5900f6efe1079a1db4decbc42479967a397d8c09d6ff2073c5655e2dc9
+SHA1: 22ee22abc8d3893b027e62011710dd9294bb5405
+MD5sum: 771dde091b67726e197eaaab21dbf42c
 Description: OpenMediaVault tgt plugin
  Plugin to setup tgt iscsi targets.
 Plugin-Section: network
