@@ -386,18 +386,18 @@ Description: OpenMediaVault LUKS encryption plugin
 Plugin-Section: filesystems
 
 Package: openmediavault-mergerfs
-Version: 8.0.5
+Version: 8.0.6
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 354
+Installed-Size: 355
 Depends: attr, libarchive-zip-perl, mergerfs (>= 2.42), openmediavault (>= 8), rsync
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-mergerfs/openmediavault-mergerfs_8.0.5_all.deb
-Size: 34320
-SHA256: 6e61e2f87fb16ac6cf76721f1b543736a788ecb57dcc5d29e5332993f5329310
-SHA1: e0df2fa02dc4cf4c19cce29fe5f6f404f3c1c404
-MD5sum: 87ae1521e540382496b7db1f840430d3
+Filename: pool/main/o/openmediavault-mergerfs/openmediavault-mergerfs_8.0.6_all.deb
+Size: 34388
+SHA256: 7b1ef6b7c8a4809121201dd2c7f1a2324c02ff4d299c8fe8614bc616a911c6b5
+SHA1: 9cc753db35cbf787dcf1534dcb884a3599697d8f
+MD5sum: 5d6ba12c75d7525d7378fb61246083ae
 Description: mergerfs plugin for openmediavault.
  Makes it possible to pool folders under a single mountpoint with mergerfs.
 Plugin-Section: filesystems
