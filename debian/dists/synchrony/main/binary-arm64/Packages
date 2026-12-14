@@ -525,7 +525,7 @@ Description: Remote mount plugin for OpenMediaVault.
 Plugin-Section: filesystems
 
 Package: openmediavault-resetperms
-Version: 8.0.3
+Version: 8.0.4
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 166
@@ -533,11 +533,11 @@ Depends: openmediavault (>= 8.0)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-resetperms/openmediavault-resetperms_8.0.3_all.deb
-Size: 13956
-SHA256: ca644af27ab8f28f643a9a526ba53d28a539fecb564b03e441161fcffae5b833
-SHA1: 45ca83b23312d3be191a830c7981be7b13f77840
-MD5sum: a3ba04a2ff3b82f2c312936d8eba0dd6
+Filename: pool/main/o/openmediavault-resetperms/openmediavault-resetperms_8.0.4_all.deb
+Size: 14036
+SHA256: 12302ad852178ef5e2b43be41c5d155220f438f7de9b562b8af768bf8f1b533a
+SHA1: 7687e6e64d38e559c05c20de62426b1ab63d35e5
+MD5sum: 047f04031cf24196681901381ac54487
 Description: Reset Permissions
  Reset permissions of shared folder.
  .
