@@ -218,18 +218,18 @@ Description: openmediavault container exec terminal plugin
 Plugin-Section: utilities
 
 Package: openmediavault-fail2ban
-Version: 8.0
+Version: 8.0.1
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 253
+Installed-Size: 286
 Depends: fail2ban, openmediavault (>= 8), whois
 Priority: optional
 Section: devel
-Filename: pool/main/o/openmediavault-fail2ban/openmediavault-fail2ban_8.0_all.deb
-Size: 24736
-SHA256: b2606e273dd6973c24f9c6ccd46b83f2b2777f44c620d5f26e6882c288ae2f1e
-SHA1: e2093910ffbca84624534bcdc478b5f193f9a327
-MD5sum: 8f55354fb9624b1fc00704318fdef143
+Filename: pool/main/o/openmediavault-fail2ban/openmediavault-fail2ban_8.0.1_all.deb
+Size: 27952
+SHA256: 9ad96e27809c67d0a29d5ac53e1ad9d3d007da2566aa762a9a7097313aae46d8
+SHA1: 873cb2e0994437764a33e14b1f4c689a731ba7c3
+MD5sum: 6d37682f52ef6d0d8b61ec988fa5ef0c
 Description: OpenMediaVault Fail2ban plugin
  Protect OMV with Fail2ban. Fail2ban scans log files and bans IPs that
  show the malicious signs -- too many password failures, seeking for
