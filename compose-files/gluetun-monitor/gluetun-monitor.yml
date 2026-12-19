@@ -1,0 +1,64 @@
+# 2026-12-19
+# https://github.com/csmarshall/gluetun-monitor
+# Gluetun Monitor v2
+# Automatic VPN monitoring and dependent container recovery
+
+---
+services:
+  docker-socket-proxy:
+    image: tecnativa/docker-socket-proxy@sha256:1f3a6f303320723d199d2316a3e82b2e2685d86c275d5e3deeaf182573b47476
+    container_name: gluetun-monitor-socket-proxy
+    restart: unless-stopped
+    environment:
+      - CONTAINERS=1
+      - POST=1
+      - EXEC=1
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - docker-proxy
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+  gluetun-monitor:
+    image: ghcr.io/csmarshall/gluetun-monitor:2
+    container_name: gluetun-monitor
+    restart: unless-stopped
+    depends_on:
+      - docker-socket-proxy
+    environment:
+      - TZ=Europe/London
+      - DOCKER_HOST=tcp://docker-socket-proxy:2375
+      # Gluetun container name
+      - GLUETUN_CONTAINER=gluetun
+      # Automatic dependent discovery
+      - DEPENDENT_CONTAINERS=auto
+      # VPN connectivity monitoring
+      - CHECK_INTERVAL=30
+      - TIMEOUT=10
+      - FAIL_THRESHOLD=2
+      - HEALTHY_WAIT_TIMEOUT=120
+      # Dependent container monitoring
+      - DEPENDENT_CONTAINER_FAILURES=2
+      - MAX_PARALLEL_CHECKS=6
+      - AUTO_RECREATE=1
+      - DNS_WAIT_TIMEOUT=30
+      # Logging
+      - LOG_LEVEL=INFO
+      - LOG_MAX_BYTES=10485760
+      - LOG_BACKUP_COUNT=5
+    volumes:
+      - CHANGE_TO_COMPOSE_DATA_PATH/gluetun-monitor/config:/config:ro
+      - CHANGE_TO_COMPOSE_DATA_PATH/gluetun-monitor/config/logs:/logs
+    networks:
+      - docker-proxy
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+networks:
+  docker-proxy:
+    driver: bridge
