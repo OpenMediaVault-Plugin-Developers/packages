@@ -748,19 +748,19 @@ Description: SnapRAID AIO plugin for OpenMediaVault
 Plugin-Section: filesystems
 
 Package: openmediavault-spindown
-Version: 8.0.4
+Version: 8.0.8
 Architecture: all
 Maintainer: Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>
-Installed-Size: 239
+Installed-Size: 256
 Depends: openmediavault (>= 8), python3 (>= 3.9), smartmontools
 Homepage: https://nader-eloshaiker.github.io/openmediavault-spindown/
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-spindown/openmediavault-spindown_8.0.4_all.deb
-Size: 20484
-SHA256: 587609d31a709892c2bd728700f1b0aad7b29dd0d9dfbbd38f385789d66dea5d
-SHA1: 378049318b941ab93d8147edc16dfcfabb40799e
-MD5sum: 5836514cf3eee85dc6bf6d72b37d9247
+Filename: pool/main/o/openmediavault-spindown/openmediavault-spindown_8.0.8_all.deb
+Size: 24784
+SHA256: 6b47e7a4044553c6c7fed044a56ed20506f05b22b5fea2f55414cabdf79714e8
+SHA1: 47d82830d3c82413985eb05cc301c665e9464e46
+MD5sum: 03556e0bbb172d7b5ff45addc1bc5436
 Description: OpenMediaVault plugin to spin down disks that ignore their timer
  Some hard disks, notably WD Red drives, stop honouring the standby timer
  openmediavault sets (Storage > Disks > Spindown time) and never sleep,
