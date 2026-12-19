@@ -3,37 +3,36 @@
 # https://github.com/kopia/kopia/tree/master
 services:
   kopia:
-      image: kopia/kopia:latest
-      container_name: Kopia
-      user: "0:0"
-      restart: "unless-stopped"
-      privileged: true
-      cap_add:
-        - SYS_ADMIN
-      security_opt:
-        - apparmor:unconfined
-      devices:
-        - /dev/fuse:/dev/fuse:rwm
-      command:
-        - server
-        - start
-        - --disable-csrf-token-checks
-        - --tls-cert-file=/data/home/XXX/ssl-certs/fullchain.pem
-        - --tls-key-file=/data/home/XXX/ssl-certs/privkey.pem
-        - --address=0.0.0.0:51515
-        - --server-username=XXX
-        - --server-password=XXX
-      volumes:
-        - CHANGE_TO_COMPOSE_DATA_PATH/kopia/tmp:/tmp:shared
-        - CHANGE_TO_COMPOSE_DATA_PATH/kopia/config:/app/config
-        - CHANGE_TO_COMPOSE_DATA_PATH/kopia/cache:/app/cache
-        - CHANGE_TO_COMPOSE_DATA_PATH/kopia/logs:/app/logs
-        - /:/data:ro
-      environment:
-        KOPIA_PASSWORD: XXX
-        TZ: Europe/Berlin
-        USER: XXX
-
+    image: kopia/kopia:latest
+    container_name: Kopia
+    user: "0:0"
+    restart: "unless-stopped"
+    privileged: true
+    cap_add:
+      - SYS_ADMIN
+    security_opt:
+      - apparmor:unconfined
+    devices:
+      - /dev/fuse:/dev/fuse:rwm
+    command:
+      - server
+      - start
+      - --disable-csrf-token-checks
+      - --tls-cert-file=/data/home/XXX/ssl-certs/fullchain.pem
+      - --tls-key-file=/data/home/XXX/ssl-certs/privkey.pem
+      - --address=0.0.0.0:51515
+      - --server-username=XXX
+      - --server-password=XXX
+    volumes:
+      - CHANGE_TO_COMPOSE_DATA_PATH/kopia/tmp:/tmp:shared
+      - CHANGE_TO_COMPOSE_DATA_PATH/kopia/config:/app/config
+      - CHANGE_TO_COMPOSE_DATA_PATH/kopia/cache:/app/cache
+      - CHANGE_TO_COMPOSE_DATA_PATH/kopia/logs:/app/logs
+      - /:/data:ro
+    environment:
+      KOPIA_PASSWORD: XXX
+      TZ: Europe/Berlin
+      USER: XXX
 ### IF you would like to assign hostname and domain name to your server.
 #      hostname: "XXX"
 #      domainname: "XXX"

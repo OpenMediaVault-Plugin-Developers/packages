@@ -15,7 +15,6 @@ services:
       CASUAL_FILE_EXT: .docx
     volumes:
       - CHANGE_TO_COMPOSE_DATA_PATH/casual/docs:/data
-
   sheets:
     image: casualoffice/sheets:latest
     container_name: casual-sheets
@@ -25,6 +24,6 @@ services:
     environment:
       CASUAL_STORAGE: local
       CASUAL_LOCAL_PATH: /data/workbooks
-      CASUAL_PERSONAL_MODE: none  # 'single' (one account) or 'multi' or 'none'
+      CASUAL_PERSONAL_MODE: none # 'single' (one account) or 'multi' or 'none'
     volumes:
       - CHANGE_TO_COMPOSE_DATA_PATH/casual/sheets:/data

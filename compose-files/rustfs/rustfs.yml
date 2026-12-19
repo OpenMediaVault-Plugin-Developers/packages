@@ -7,8 +7,8 @@ services:
     container_name: rustfs
     restart: unless-stopped
     ports:
-      - "9000:9000"   # S3 API
-      - "9001:9001"   # Console/UI
+      - "9000:9000" # S3 API
+      - "9001:9001" # Console/UI
     environment:
       # RustFS supports setting these via env vars (recommended in docs)
       RUSTFS_ADDRESS: ":9000"
