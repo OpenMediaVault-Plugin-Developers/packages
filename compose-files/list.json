@@ -44,14 +44,6 @@
     "description": "A lightweight server resource monitoring hub with historical data, docker stats, and alerts."
   },
   {
-    "name": "binhex-delugevpn",
-    "description": "Deluge is a full-featured ​BitTorrent client with VPN"
-  },
-  {
-    "name": "binhex-qbittorrentvpn",
-    "description": "qBittorrent is a bittorrent client with VPN"
-  },
-  {
     "name": "blender",
     "description": "[Blender](https://www.blender.org/) is a free and open-source 3D computer graphics software toolset used for creating animated films, visual effects, art, 3D printed models, motion graphics, interactive 3D applications, virtual reality, and computer games. **This image does not support GPU rendering out of the box only accelerated workspace experience**"
   },
@@ -222,6 +214,10 @@
   {
     "name": "gluetun",
     "description": "VPN client to multiple VPN service providers"
+  },
+  {
+    "name": "gluetun-monitor",
+    "description": "watches VPN connectivity for a Gluetun container"
   },
   {
     "name": "gokapi",
