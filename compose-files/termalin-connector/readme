@@ -1,0 +1,1 @@
+Termalin Connector is the outbound-only agent of Termalin, an SSH client. It dials out to Termalin and reaches this machine and the servers, internal sites and desktops on its network, with no inbound port open. It needs a Termalin account on Pro or the 14-day trial: put the enrolment token into TERMALIN_TOKEN in the env file before the first start.
