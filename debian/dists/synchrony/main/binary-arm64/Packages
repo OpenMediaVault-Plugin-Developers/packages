@@ -151,20 +151,20 @@ Description: borgbackup plugin for OpenMediaVault.
 Plugin-Section: backup
 
 Package: openmediavault-compose
-Version: 8.2.10
+Version: 8.2.11
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 2031
+Installed-Size: 2089
 Depends: borgbackup, openmediavault (>= 8.7.2), openmediavault-omvextrasorg (>= 8), openmediavault-sharerootfs, python3-docker, python3-pretty-yaml
 Recommends: openmediavault-cterm (>= 8)
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-compose/openmediavault-compose_8.2.10_all.deb
-Size: 169380
-SHA256: 5e0dd15c2ae5237daad464f85bd1fc372ed377bb5ffe7baedb383f9a732a4b0b
-SHA1: 1582d09cee0053e59db2af3908454b3317314627
-MD5sum: 6d2d538004760e1ca03a85948c106020
+Filename: pool/main/o/openmediavault-compose/openmediavault-compose_8.2.11_all.deb
+Size: 174144
+SHA256: 5122aac6b1f61ad8a5edbfa75de73cf449b842552302e82030111a2951cd8910
+SHA1: f27f584da686ffb624bf9ec59cdb9fdffb708afa
+MD5sum: a32083449e42f15f0bc8952e55617e10
 Description: OpenMediaVault compose plugin
  This plugin enhances OpenMediaVault by providing a comprehensive solution for managing
  Docker containers and their resources. Key features include:
