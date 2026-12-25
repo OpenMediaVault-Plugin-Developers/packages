@@ -618,18 +618,18 @@ Description: Reset Permissions
 Plugin-Section: utilities
 
 Package: openmediavault-restic
-Version: 8.0.5
+Version: 8.0.6
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 1039
+Installed-Size: 1173
 Depends: openmediavault (>= 8), restic, rclone
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-restic/openmediavault-restic_8.0.5_all.deb
-Size: 64192
-SHA256: 45428141c7b7acfe91debba9d55b80fab105c5b9d5d1440e772a588554c344fe
-SHA1: 4f8cf6c1c2855568c4228670ec4947fbe8134d0c
-MD5sum: 829353f89ee8fa32bd5524abbd0a0711
+Filename: pool/main/o/openmediavault-restic/openmediavault-restic_8.0.6_all.deb
+Size: 79268
+SHA256: 72dd09e4d245a7d221247f8d18ab894c368f8f9af3342abb3a576f11063a8e67
+SHA1: bc548bf8b099f9519377c51b1efe101ed494379b
+MD5sum: 58e31acf040f73eabd9ad64bed95b650
 Description: restic plugin for OpenMediaVault.
  Restic is a deduplicating backup program.
  Optionally, it supports compression and authenticated
