@@ -976,19 +976,19 @@ Description: openmediavault plugin to reduce OS writes using tmpfs+overlayfs
  dropped on reboot or flushed on demand / shutdown via systemd units.
 
 Package: openmediavault-zfs
-Version: 8.1.7
+Version: 8.1.8
 Architecture: amd64
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 1728
+Installed-Size: 1773
 Depends: openmediavault (>= 8.6), zfsutils-linux, zfs-zed, omv-zfs-provider-pve | omv-zfs-provider-dkms | zfs-dkms
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-zfs/openmediavault-zfs_8.1.7_amd64.deb
-Size: 145244
-SHA256: 10b73829a857dfb39ad91d0befe4a17a354ae80c51e0416cc6129b76404a3ed1
-SHA1: 7246a09c321fa112d8baa52593f2f4eaf09fa78a
-MD5sum: 6c71fe7cbf83ae301a0963566d017956
+Filename: pool/main/o/openmediavault-zfs/openmediavault-zfs_8.1.8_amd64.deb
+Size: 147788
+SHA256: 7fbfc624ba93f3316d2a0fbd56391f5d3c399ac65cf9f97421050c0dffcc1de0
+SHA1: 87225d874198a8f08ce02c6c78421d2e5824f0b3
+MD5sum: ebea4bf1106566aa3e0d7eb70a063a87
 Description: OpenMediaVault plugin for ZFS
  ZFS is a combined file system and logical volume manager designed
  by Sun Microsystems. The features of ZFS include protection against
