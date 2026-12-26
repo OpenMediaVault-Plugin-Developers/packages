@@ -697,19 +697,19 @@ Description: OpenMediaVault plugin to spin down disks that ignore their timer
 Plugin-Section: storage
 
 Package: openmediavault-standbysystemdisk
-Version: 8.0.2
+Version: 8.0.3
 Architecture: all
 Maintainer: Nader Eloshaiker <1904325+nader-eloshaiker@users.noreply.github.com>
-Installed-Size: 1179
+Installed-Size: 1263
 Depends: openmediavault (>= 8), python3 (>= 3.9), dosfstools, e2fsprogs, efibootmgr, fdisk, rsync (>= 3.5.0)
 Homepage: https://nader-eloshaiker.github.io/openmediavault-standbysystemdisk/
 Priority: optional
 Section: admin
-Filename: pool/main/o/openmediavault-standbysystemdisk/openmediavault-standbysystemdisk_8.0.2_all.deb
-Size: 69952
-SHA256: 5d99ed9f5cf3548873bee33d9b17f7c4a9de75a193fe2d370cdebe242c6ca276
-SHA1: 17a2d2054cd67ff465ced0f54fad70439bb11eae
-MD5sum: 0e2ae53419b31d734b6c87b7752e662d
+Filename: pool/main/o/openmediavault-standbysystemdisk/openmediavault-standbysystemdisk_8.0.3_all.deb
+Size: 91884
+SHA256: bcbbad31f0d7620487c307340ad4d83ecfe6e4d2985c7d05f412be30c1ee3275
+SHA1: 32c7cdb37ac98ddeed71cf6f5500761eda333c62
+MD5sum: 44827da9004d64d3c86bdd1454db4446
 Description: OpenMediaVault plugin to keep a bootable standby system disk
  Keeps a second disk as a startable copy of the openmediavault system
  disk. Changes are copied once the system has stayed the same for a
