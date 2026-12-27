@@ -134,7 +134,7 @@ Description: OpenMediaVault AutoShutdown Plugin
 Plugin-Section: utilities
 
 Package: openmediavault-backup
-Version: 8.1.2
+Version: 8.1.3
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
 Installed-Size: 558
@@ -142,11 +142,11 @@ Depends: fsarchiver, openmediavault (>= 8), borgbackup, rsync, fdisk, gdisk, par
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: misc
-Filename: pool/main/o/openmediavault-backup/openmediavault-backup_8.1.2_all.deb
-Size: 56828
-SHA256: b787336cb1416487a27fc4357a87a9f9cf75c8a1e081108add5bfa2992cbe81b
-SHA1: ae0a4cbc9871a096815e062925f22410e4dad010
-MD5sum: 8b7c973ad4c72b5ff01013e8975bac0c
+Filename: pool/main/o/openmediavault-backup/openmediavault-backup_8.1.3_all.deb
+Size: 56980
+SHA256: 9768405e14513e49ddaeb43cf6f12fbcb4565a8a998e26f220ccc0bd93dd3591
+SHA1: 4b2bf87cd005b152be3a0dab13f9e63496741716
+MD5sum: ac0bf2abf466553de454a5d929a9fe19
 Description: backup plugin for OpenMediaVault.
  This plugin will backup the entire OpenMediaVault
  system minus data drives or system drive for

@@ -1,26 +1,26 @@
 Codename: synchrony
-Date: Sun, 27 Dec 2026 14:36:58 UTC
+Date: Sun, 27 Dec 2026 17:58:58 UTC
 Architectures: amd64 arm64
 Components: main
 Description: omv-extras plugin repository for OMV 8.x Synchrony
 MD5Sum:
- b5e25a860ae9218a38e062ca0ef54954 40667 main/binary-amd64/Packages
- 771a5d1aab45c406d1266f5e05ae4d50 13072 main/binary-amd64/Packages.gz
+ 2e7bb31dc2c1f98fd5bccd07da2d02c8 40667 main/binary-amd64/Packages
+ 478c85791a60efec9d336533eb5b32db 13075 main/binary-amd64/Packages.gz
  13eea9161c1f79b0d81296677afee676 100 main/binary-amd64/Release
- acaafc0528b6c92ee395feb7d61f045a 37572 main/binary-arm64/Packages
- 38dd1e6b5ee9b105791bf2005c339f49 12129 main/binary-arm64/Packages.gz
+ 0f34c2403b1501e3d25092aa9a1d62ee 37572 main/binary-arm64/Packages
+ 84d08ebf4155c6f4b4c55cd7d89179c8 12127 main/binary-arm64/Packages.gz
  a41bf22cb5943320099d60ba7efbd2cc 100 main/binary-arm64/Release
 SHA1:
- fb2f18c2abf9ad9d6cf94e11f80a60aed0099fac 40667 main/binary-amd64/Packages
- 44dabc38d18784133c1e946bfe4698a03bd6c643 13072 main/binary-amd64/Packages.gz
+ faa661d2a06dd385bf1606ad102aacbd9f236732 40667 main/binary-amd64/Packages
+ fbace085ba1b47e1d6ea6786d9d6d7319f4870f6 13075 main/binary-amd64/Packages.gz
  c249fa72c2baefedbef59622a2eb5fb9c0f6078f 100 main/binary-amd64/Release
- 196871463bed333bea7a6a0dc661d3b0e7b1ecc4 37572 main/binary-arm64/Packages
- be94cc63374cf61fa6500b9efc1a65459b670cae 12129 main/binary-arm64/Packages.gz
+ fb16fadfca4f21ce51ab824ea1e7d6c4713c4607 37572 main/binary-arm64/Packages
+ ce60c0ba1f1576afc12f9b65707a7e1f23d818ed 12127 main/binary-arm64/Packages.gz
  b4f3dd4e82d3e146c94233e4697de22148a6bd54 100 main/binary-arm64/Release
 SHA256:
- d430249747a0893e38a657a52c5d3e20ec66c0702e143713dd12e1b02d651075 40667 main/binary-amd64/Packages
- c81b39c58f7bbf444ea68692a884ccee17a11a47826fdb6890ea19ee5d668847 13072 main/binary-amd64/Packages.gz
+ 8547964128f84e724dac3de719f8954331890ad1c720e723afdd6b6940a71970 40667 main/binary-amd64/Packages
+ 85401dd481e797d611f788d45b4d4c1161db87d20cf3d5dc409365d1bfd1b57c 13075 main/binary-amd64/Packages.gz
  c5d4d1d1f7275ff07a01fe8446ef174bbbd57768dd13d775c3b4ab7f64bae8d1 100 main/binary-amd64/Release
- 4a32e5afee28ac150e5a3bae0aa5637ed0926e6385cf4028ce34bc57ed984955 37572 main/binary-arm64/Packages
- a6b1283d4fb2ea0454acf1c3c799257be3e4b9b459bf704e4314fce00b1e2a6d 12129 main/binary-arm64/Packages.gz
+ 12cac77719e8bf7c6fb028dd53a98b9eef387f572092e3148ba0285b8fff6b77 37572 main/binary-arm64/Packages
+ c880a1da36ccad3a8ec4ac92623c11686e5d06e2e212fdd195e8cb20255a9cef 12127 main/binary-arm64/Packages.gz
  e1ddf7e8c05999cd7eec8a286e92f042733df7b2325c4ac0f41d6af3cb5d6f35 100 main/binary-arm64/Release
