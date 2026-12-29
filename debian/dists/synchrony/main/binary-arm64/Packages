@@ -199,20 +199,20 @@ Description: cpu temperature plugin for openmediavault
 Plugin-Section: filesystems
 
 Package: openmediavault-cterm
-Version: 8.0.7
+Version: 8.0.8
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 617
+Installed-Size: 641
 Depends: openmediavault (>= 8), python3-flask, python3-flask-socketio, python3-pam
 Recommends: python3-simple-websocket
 Homepage: http://omv-extras.org/
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-cterm/openmediavault-cterm_8.0.7_all.deb
-Size: 264844
-SHA256: d4c9a14df43f5bace802252ee37dc952fc68f8614a855447c16f46ec2bbf0f81
-SHA1: e5756b90577783d77e41787a9d4ec591668a6744
-MD5sum: df77061ed13c7a3d73b83681cde0c013
+Filename: pool/main/o/openmediavault-cterm/openmediavault-cterm_8.0.8_all.deb
+Size: 272308
+SHA256: 47d2ac876fddc50888a66c9c53aa6cce3031a6a6b97d1648bca766e1ba25a893
+SHA1: d6c058f7d9ca0382178688859188b20986e39a44
+MD5sum: 4242a900e0ac3277ce4abfefa527729e
 Description: openmediavault container exec terminal plugin
  This plugin adds a container execute terminal.
 Plugin-Section: utilities
