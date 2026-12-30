@@ -2,35 +2,35 @@
 Hash: SHA512
 
 Codename: synchrony
-Date: Wed, 30 Dec 2026 00:28:57 UTC
+Date: Wed, 30 Dec 2026 12:08:13 UTC
 Architectures: amd64 arm64
 Components: main
 Description: omv-extras plugin repository for OMV 8.x Synchrony
 MD5Sum:
- 7d454dd53315a0a54ef6a87267bec9fe 40667 main/binary-amd64/Packages
- 41a503b4b3ce679aff7495cb13e3fbe8 13086 main/binary-amd64/Packages.gz
+ e492fb9d374ac64cae53bbe6c03bc8a8 40668 main/binary-amd64/Packages
+ f492e679f80a37d21d928f3ba0c7e714 13086 main/binary-amd64/Packages.gz
  13eea9161c1f79b0d81296677afee676 100 main/binary-amd64/Release
- 2371be8197b12c8e6b16dea070cd1d05 37572 main/binary-arm64/Packages
- db519e187a14768033236d1f726ab489 12133 main/binary-arm64/Packages.gz
+ b03fedb6b8af072f8fc58a8d4de12e18 37573 main/binary-arm64/Packages
+ 4023b0a83c7280cd1e7ff826b9d3d08d 12135 main/binary-arm64/Packages.gz
  a41bf22cb5943320099d60ba7efbd2cc 100 main/binary-arm64/Release
 SHA1:
- 4e0737725f84e9d1dc9f8c55b910d2ba76408f2b 40667 main/binary-amd64/Packages
- d20999e0285a93c65a8fed07e5730216d709e8bc 13086 main/binary-amd64/Packages.gz
+ 862bf30c029ae2780504e68f3c503fc3c03eb0d3 40668 main/binary-amd64/Packages
+ fbd1da0b3693ae3144134b379acce4a3a5ed51ef 13086 main/binary-amd64/Packages.gz
  c249fa72c2baefedbef59622a2eb5fb9c0f6078f 100 main/binary-amd64/Release
- 0ce5be90df8d8681ea3eadae6dce9a00381d6747 37572 main/binary-arm64/Packages
- 7296053927ab7caf37e0f57a6674a238b028cd9b 12133 main/binary-arm64/Packages.gz
+ 48ca11869e455a2f4722ee5192f2808372d4ea08 37573 main/binary-arm64/Packages
+ 92ae76d780fd35d5046278071f70bacbcf63c5e6 12135 main/binary-arm64/Packages.gz
  b4f3dd4e82d3e146c94233e4697de22148a6bd54 100 main/binary-arm64/Release
 SHA256:
- dc4ca3b20117e415f4bd58fb29c334b41a9557bd4352d0ee5957cf5b8e87a034 40667 main/binary-amd64/Packages
- 6d6f5451be9ac251987d112e228f27afdbf68f8a1b517172571e37b582281f5f 13086 main/binary-amd64/Packages.gz
+ c40a474877efdf3c02d2297997e5c56fab646f7b47da154f3cb64788214a513b 40668 main/binary-amd64/Packages
+ 594f902dce7b5c8f3d4fede0d207f10889d9a8b9fc0191d754ad6c6cbea2b9eb 13086 main/binary-amd64/Packages.gz
  c5d4d1d1f7275ff07a01fe8446ef174bbbd57768dd13d775c3b4ab7f64bae8d1 100 main/binary-amd64/Release
- 0e7e22329b646fec0e2f265caae616ef23d15d3198eddca4d7c9fd2bf5775bfd 37572 main/binary-arm64/Packages
- b99eb1f63b9dea36843103d2b38a7edcb51783236d78a27978f4234e6bdb6c9f 12133 main/binary-arm64/Packages.gz
+ acc6e4242381986fe157dafe68091ee0bf6934a987acba318c8a88fb490c7def 37573 main/binary-arm64/Packages
+ ef9d750f89e04b4e582b1940e7e03549ab440d5f53e93cad058942b28117e9ab 12135 main/binary-arm64/Packages.gz
  e1ddf7e8c05999cd7eec8a286e92f042733df7b2325c4ac0f41d6af3cb5d6f35 100 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTci1QDZltqgW6AcURj2KfRf9wpgAUCazRQSgAKCRBj2KfRf9wp
-gHaXAP9zFC2qJUEMZ9Z0RCYU4F4SO4XigeSvNklzRN1O4NmLAgEAlJqeLxj01uyK
-Aq6gvFsj4nTl3P+FoI4Z7U1gLCHWqw0=
-=DJ/a
+iHUEARYKAB0WIQTci1QDZltqgW6AcURj2KfRf9wpgAUCazT0LgAKCRBj2KfRf9wp
+gBpSAP9YhH9aiDCtsbnPR7d0wLy+XmdxEKKBXQzxtwefaSSmNgD9HU9BZABC2/40
+M52fyEHztbed4s90+ztOKWTzvt8k+AY=
+=jIUV
 -----END PGP SIGNATURE-----
