@@ -637,19 +637,19 @@ Description: restic plugin for OpenMediaVault.
 Plugin-Section: backup
 
 Package: openmediavault-rsnapshot
-Version: 8.1.1
+Version: 8.1.2
 Architecture: all
 Maintainer: OpenMediaVault Plugin Developers <plugins@omv-extras.org>
-Installed-Size: 249
+Installed-Size: 302
 Depends: openmediavault (>= 8), rsnapshot
 Homepage: http://omv-extras.org
 Priority: optional
 Section: net
-Filename: pool/main/o/openmediavault-rsnapshot/openmediavault-rsnapshot_8.1.1_all.deb
-Size: 23860
-SHA256: e7601ca23a29887b9ca73d1962a38714b676859eedc2f3c8b0c79a9b19c0b391
-SHA1: 696834d5e491208e966c2a111447819549197e62
-MD5sum: b93639900f90357cd564b9507cf4930a
+Filename: pool/main/o/openmediavault-rsnapshot/openmediavault-rsnapshot_8.1.2_all.deb
+Size: 27204
+SHA256: 00bcda0db5af352bb75903a86bd743e0e93cf62891efd958a78064fb9d0f5459
+SHA1: 267ecaa90cac57dd569a4387ef66e0187cd45848
+MD5sum: 75a322b46bac3dcc92e56289101dc44c
 Description: OpenMediaVault rsnapshot backup plugin.
  Configures Backups by using rsnapshot, allowing rotating
  incremental backups.
