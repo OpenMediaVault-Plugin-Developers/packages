@@ -1,0 +1,1 @@
+LuNetka draws a live map of your home network (router, switches, access points, devices) and watches them: ping, HTTP, Home Assistant, TrueNAS, UniFi, Tailscale, with history and alerts. Open port 8467; a setup wizard finds the devices and asks for an admin password.
