@@ -1,0 +1,24 @@
+---
+# Date: 2027-01-02
+# https://github.com/oskar-stierand/LuNetka
+# https://lunetka.com
+# https://github.com/oskar-stierand/LuNetka/pkgs/container/lunetka
+services:
+  lunetka:
+    image: ghcr.io/oskar-stierand/lunetka:latest
+    container_name: lunetka
+    # Host network: LuNetka has to see the LAN itself to find devices
+    # (ping sweep, ARP, UPnP) and to read the speed of the network card.
+    # There is no port mapping; the web page is on LUNETKA_PORT of this server.
+    network_mode: host
+    environment:
+      - LUNETKA_PORT=${LUNETKA_PORT}
+      # Starts as root to take ownership of the data folder, then runs as this user.
+      - PUID=${PUID}
+      - PGID=${PGID}
+    volumes:
+      - CHANGE_TO_COMPOSE_DATA_PATH/lunetka/data:/data
+      # Optional, with Tailscale installed on this server: shows which devices
+      # are online over Tailscale.
+      # - /var/run/tailscale:/var/run/tailscale:ro
+    restart: unless-stopped
